@@ -1,0 +1,8 @@
+{
+  "proxy_port": ":9090",
+  "backends": [
+    "http://localhost:8081",
+    "http://localhost:8082",
+    "http://localhost:8083"
+  ]
+}
